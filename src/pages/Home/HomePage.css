@@ -1,0 +1,141 @@
+/* ---------- Page Container ---------- */
+.home-page-container {
+  width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding-bottom: 100px;
+
+  background: linear-gradient(135deg, #5f27cd, #8e44ff, #9b59ff);
+  background-size: 200% 200%;
+  animation: bgMove 10s ease infinite;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ---------- Header ---------- */
+.home-header {
+  padding: 54px 42px; /* 3× original 18px 14px */
+  text-align: center;
+}
+
+.title {
+  font-size: 66px; /* 3× original 22px */
+  font-weight: 700;
+  letter-spacing: 1.8px; /* 3× 0.6px */
+  color: white;
+  text-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* ---------- List ---------- */
+.list {
+  padding: 30px 36px; /* 3× 10px 12px */
+  box-sizing: border-box;
+}
+
+.list-card {
+  width: 100%;
+  border-radius: 48px !important; /* 3× 16px */
+  background: rgba(255, 255, 255, 0.18) !important;
+  border: none !important;
+  backdrop-filter: blur(14px);
+  margin-bottom: 42px; /* 3× 14px */
+  box-shadow: 0 18px 48px rgba(0,0,0,0.23); /* 3× 6px 16px */
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.list-card:active {
+  transform: scale(0.97);
+  box-shadow: 0 9px 30px rgba(0,0,0,0.25); /* 3× 3px 10px */
+}
+
+.sizedbox {
+  height: 300px;
+}
+/* ---------- Card Content ---------- */
+.number-badge {
+  width: 90px; /* 3× 30px */
+  height: 90px; /* 3× 30px */
+  background: white;
+  color: #6c2cf7;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px; /* 3× 10px */
+  box-shadow: 0 9px 24px rgba(255,255,255,0.35); /* 3× 3px 8px */
+  font-size: 36px; /* approx 3× for visibility */
+}
+
+.item-input-text {
+  font-size: 42px; /* 3× 14px */
+  font-weight: 500;
+  margin: 0 0 0 30px; /* 3× 10px */
+  color: white;
+  line-height: 3.9rem; /* 3× 1.3rem */
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  max-height: 12.6rem; /* 3× 4.2rem */
+  overflow: hidden;
+  flex-grow: 1;
+}
+
+.edit-arrow {
+  font-size: 66px; /* 3× 22px */
+  font-weight: bold;
+  color: white;
+  opacity: 0.8;
+  margin-left: 18px; /* 3× 6px */
+  flex-shrink: 0;
+}
+
+/* ---------- Scroll Behavior ---------- */
+body {
+  overscroll-behavior-y: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Responsive adjustments (optional) ---------- */
+@media (max-width: 420px) {
+  .home-header {
+    padding: 48px 36px;
+  }
+
+  .title {
+    font-size: 60px;
+  }
+
+  .list {
+    padding: 24px 30px;
+  }
+
+  .list-card {
+    margin-bottom: 36px;
+  }
+
+  .number-badge {
+    width: 84px;
+    height: 84px;
+    font-size: 33px;
+    border-radius: 28px;
+  }
+
+  .item-input-text {
+    font-size: 39px;
+    max-height: 11.7rem;
+    margin-left: 27px;
+    line-height: 3.6rem;
+  }
+
+  .edit-arrow {
+    font-size: 60px;
+    margin-left: 16px;
+  }
+}
